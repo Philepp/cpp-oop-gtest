@@ -1,5 +1,0 @@
-if(EXISTS "/home/filipp/cpp-oop-gtest/build/geo_tests[1]_tests.cmake")
-  include("/home/filipp/cpp-oop-gtest/build/geo_tests[1]_tests.cmake")
-else()
-  add_test(geo_tests_NOT_BUILT geo_tests_NOT_BUILT)
-endif()

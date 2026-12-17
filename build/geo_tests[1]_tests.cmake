@@ -1,5 +1,0 @@
-add_test([=[CircleTest.AreaIsPositive]=]  /home/filipp/cpp-oop-gtest/build/geo_tests [==[--gtest_filter=CircleTest.AreaIsPositive]==] --gtest_also_run_disabled_tests)
-set_tests_properties([=[CircleTest.AreaIsPositive]=]  PROPERTIES WORKING_DIRECTORY /home/filipp/cpp-oop-gtest/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
-add_test([=[ShapeGroupTest.TotalArea]=]  /home/filipp/cpp-oop-gtest/build/geo_tests [==[--gtest_filter=ShapeGroupTest.TotalArea]==] --gtest_also_run_disabled_tests)
-set_tests_properties([=[ShapeGroupTest.TotalArea]=]  PROPERTIES WORKING_DIRECTORY /home/filipp/cpp-oop-gtest/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
-set(  geo_tests_TESTS CircleTest.AreaIsPositive ShapeGroupTest.TotalArea)
