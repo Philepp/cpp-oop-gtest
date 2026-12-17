@@ -1,3 +1,30 @@
-Start testing: Dec 17 20:29 MSK
+Start testing: Dec 17 21:02 MSK
 ----------------------------------------------------------
-End testing: Dec 17 20:29 MSK
+2/2 Testing: ShapeGroupTest.TotalArea
+2/2 Test: ShapeGroupTest.TotalArea
+Command: "/home/filipp/cpp-oop-gtest/build/geo_tests" "--gtest_filter=ShapeGroupTest.TotalArea" "--gtest_also_run_disabled_tests"
+Directory: /home/filipp/cpp-oop-gtest/build
+"ShapeGroupTest.TotalArea" start time: Dec 17 21:02 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/filipp/cpp-oop-gtest/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ShapeGroupTest.TotalArea
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ShapeGroupTest
+[ RUN      ] ShapeGroupTest.TotalArea
+[       OK ] ShapeGroupTest.TotalArea (0 ms)
+[----------] 1 test from ShapeGroupTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ShapeGroupTest.TotalArea" end time: Dec 17 21:02 MSK
+"ShapeGroupTest.TotalArea" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 17 21:02 MSK

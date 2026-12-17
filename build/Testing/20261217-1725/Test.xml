@@ -24,11 +24,39 @@
 	ProcessorClockFrequency="1996.2"
 	>
 	<Testing>
-		<StartDateTime>Dec 17 20:29 MSK</StartDateTime>
-		<StartTestTime>1797528542</StartTestTime>
-		<TestList/>
-		<EndDateTime>Dec 17 20:29 MSK</EndDateTime>
-		<EndTestTime>1797528542</EndTestTime>
+		<StartDateTime>Dec 17 21:02 MSK</StartDateTime>
+		<StartTestTime>1797530530</StartTestTime>
+		<TestList>
+			<Test>./ShapeGroupTest.TotalArea</Test>
+		</TestList>
+		<Test Status="passed">
+			<Name>ShapeGroupTest.TotalArea</Name>
+			<Path>.</Path>
+			<FullName>./ShapeGroupTest.TotalArea</FullName>
+			<FullCommandLine>/home/filipp/cpp-oop-gtest/build/geo_tests "--gtest_filter=ShapeGroupTest.TotalArea" "--gtest_also_run_disabled_tests"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.0108816</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/home/filipp/cpp-oop-gtest/build/geo_tests "--gtest_filter=ShapeGroupTest.TotalArea" "--gtest_also_run_disabled_tests"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value encoding="base64" compression="gzip">eJyNkE1rwzAMhu/+FTo2B8frtdBDYSOHQTeS7hRCcRM1NdiWcezt7y9OSmkGK9VJH4+kVyqjtcr2YKSyqwzOngyICxkUZ6WVc6J1jhM53gccgjhFpTtx7NANoifqNaY0H3x7F4opTN4xjc3blu0p4AaKCYHDWIFxfEAPW6gu0mHhKbqUzw8UpN55lKze3qyB8qpzDWHqTjqv/hBVwJzV/GYNFJpOUs91tN/KkzVoRxYDj+4PfD9zqYbVUH7tYbLmgdKZgI/3BxSsXsAM2bOrZxxCas/Yc9cFlJ539GOXv/vvZ+ClzZd7xks+d1X19prundmc/QIW6bGw====</Value>
+				</Measurement>
+			</Results>
+		</Test>
+		<EndDateTime>Dec 17 21:02 MSK</EndDateTime>
+		<EndTestTime>1797530530</EndTestTime>
 		<ElapsedMinutes>0</ElapsedMinutes>
 	</Testing>
 </Site>
