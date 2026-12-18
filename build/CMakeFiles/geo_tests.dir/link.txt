@@ -1,1 +1,0 @@
-/usr/bin/g++ -g CMakeFiles/geo_tests.dir/tests/test_shape.cpp.o -o geo_tests  libgeo_lib.a lib/libgtest_main.a lib/libgtest.a 

@@ -1,2 +1,0 @@
-/usr/bin/ar qc libgeo_lib.a CMakeFiles/geo_lib.dir/src/shape.cpp.o
-/usr/bin/ranlib libgeo_lib.a
