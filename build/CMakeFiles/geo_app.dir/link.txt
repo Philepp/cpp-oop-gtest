@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/geo_app.dir/src/main.cpp.o -o geo_app  libgeo_lib.a 

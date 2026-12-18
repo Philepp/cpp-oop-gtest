@@ -25,5 +25,7 @@ int main() {
     std::cout << "Total shapes in group: " << group.size() 
               << ", Total area: " << group.totalArea() << "\n";
 
+    
+    std::cout << "Bez izmeneniy";
     return 0;
 }
